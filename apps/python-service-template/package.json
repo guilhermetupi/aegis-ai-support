@@ -1,0 +1,10 @@
+{
+  "name": "@aegis-ai/python-service-template",
+  "private": true,
+  "scripts": {
+    "dev": "uv run uvicorn app.main:app --reload --app-dir src --port 8000",
+    "lint": "uv run ruff check app tests",
+    "format": "uv run ruff format app tests",
+    "test": "uv run pytest"
+  }
+}
